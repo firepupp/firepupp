@@ -1,6 +1,8 @@
 <p align="center"> <img align="center" <img src="https://visitor-badge.laobi.icu/badge?page_id=lax1e.visitor-badge&left_text=%E2%A4%B7%20%E3%82%9BFires%20I%20put%20out%20!!&left_color=%23ED4B15&right_color=%23EDD015&logo=vite" alt="visitor badge"/> </p>
 
-<h3 align="center"><a href="https://decomytree.net/t/v6K9r4">ꜱɪɢɴ ᴍʏ ᴛʀᴇᴇ !!</a></h3>
+<h3 align="center"><a href="https://decomytree.net/t/v6K9r4">ꜱɪɢɴ ᴍʏ ᴛʀᴇᴇ !!</a></h3> <br>
+
+<p align="center"><img width="600" height="24" alt="image" src="https://github.com/user-attachments/assets/2ea55c38-9bd5-4ae0-a5c4-4031005b3357" /></p>
 
 ## <h1 align="center">$\color{#ED3315}{\text{ᴘᴏɴʏ ᴛᴏᴡɴ ' ꜱ ᴍᴀʀꜱʜᴀʟʟ ᴛʜᴇ ꜰɪʀᴇᴘᴜᴘ !}}$</h1>
 
