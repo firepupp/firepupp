@@ -66,3 +66,14 @@
 
 <p align="center"><img width="2048" height="189" alt="image" src="https://github.com/user-attachments/assets/67dfae03-90e5-40e9-813a-f4f9aa9d19ab" /></p>
 
+<h3 align="center">
+<details>
+  <summary>TW: VENT . In a kind way dont read if you wouldn't like to see me vent</summary>
+
+ι mιght ᥒot bᥱ doιᥒg mᥱᥒtᥲᥣᥣყ wᥱᥣᥣ rᥒ bυt ι ᥴᥲᥒt ᥲssυmᥱ so wιthoυt fᥱᥱᥣιᥒg ᥣιkᥱ ι'm ovᥱrrᥱᥲᥴtιᥒg, ᥣιkᥱ, ι'vᥱ bᥱᥱᥒ fιᥒᥱ thιs ᥱᥒtιrᥱ tιmᥱ ᥲᥒd ᥒow thιᥒgs ᥲrᥱ goιᥒg dowᥒhιᥣᥣ ᥲᥒd ι kᥒow ᥒot ᥲᥣᥣ ρᥱoρᥣᥱ ᥲrᥱ ᥣιkᥱ thᥲt bυt ι fᥱᥱᥣ ᥣιkᥱ ιf ι do ρᥣᥲᥴᥱ mᥱᥒtᥲᥣᥣყ υᥒwᥱᥣᥣ ιᥒ mყ bιos ι wιᥣᥣ bᥱ ᥲskᥱd for ρroof or ᥲ dιᥲgᥒosιs ᥲᥒd whᥱᥒ ι doᥒt hᥲvᥱ ιt ιm sᥴᥲrᥱd of bᥱιᥒg ᥴᥲᥣᥣᥱd ᥲ ᥣιᥲr or ᥲttᥱᥒtιoᥒ sᥱᥱkᥱr or thᥲt ι mᥲkιᥒg fυᥒ of ρᥱoρᥣᥱ who ᥲrᥱ ᥲᥴtυᥲᥣᥣყ mᥱᥒtᥲᥣᥣყ υᥒwᥱᥣᥣ. whᥲtᥱvᥱr ιt ιs ι thιᥒk ιm kιᥒd of strυggᥣιᥒg ᥲᥒd sᥴᥲrᥱd to rᥱᥲᥴh oυt to ᥲᥒყoᥒᥱ. mιght dᥱᥣᥱtᥱ/ᥴhᥲᥒgᥱ thιs ιf ι fᥱᥱᥣ ᥣιkᥱ so
+
+ιt mιght ᥲᥣso bᥱ bᥱᥴᥲυsᥱ ᥴυrrᥱᥒtᥣყ ιm ᥒot qυιtᥱ ᥲbᥣᥱ to rᥱᥲᥴh oυt to thᥱ ρᥱoρᥣᥱ ι υsυᥲᥣᥣყ woυᥣd ᥲᥒd ιm ᥲᥣso worrιᥱd for somᥱ of thᥱm rιght ᥒow bυt ι doᥒt wᥲᥒt to ᥲsk or sᥲყ somᥱthιᥒg thᥲt wιᥣᥣ mᥲkᥱ ιt worsᥱ for thᥱ both of υs or morᥱ. ι wᥲᥒᥒᥲ tᥱxt somᥱoᥒᥱ bυt ι ᥴᥲᥒt bᥱᥴᥲυsᥱ ι ᥴᥲᥒt do ιt wιthoυt fᥱᥱᥣιᥒg ρυshყ ᥲᥒd forᥴᥱfυᥣ. ᥒot to mᥱᥒtιoᥒ ι'vᥱ hᥲd ᥲᥒ ιssυᥱ wιth sᥱᥴoᥒd thoυghts ᥲftᥱr sᥲყιᥒg ᥲᥒყthιᥒg to ᥣιtᥱrᥲᥣᥣყ ᥲᥒყoᥒᥱ
+
+</details>
+</h3>
+
