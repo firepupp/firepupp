@@ -8,6 +8,8 @@
 
 <h2 align="center">$\color{#ED4B15}{\text{ᴍᴀʀꜱʜᴀʟʟ | ᴍᴀʀ | ʟᴀxɪᴇ . ᴛʜᴇʏ / ᴛʜᴇᴍ}}$</h2>
 
+<p align="center"><img width="505" height="33" alt="image" src="https://github.com/user-attachments/assets/26f9b446-55e3-4eac-8a40-a2250dfae5e7" /></p>
+
 <h3 align="center">$\color{#ED4B15}{\text{ᴍᴀʀꜱʜᴀʟʟ ꜰʀᴏᴍ ᴘᴀᴡ ᴘᴀᴛʀᴏʟ ꜰɪᴄᴛᴋɪɴ + ꜰɪᴄᴛꜰʟᴇᴄᴛ , ʀᴇᴅ ꜰʀᴏᴍ ʀʙꜰꜱ ʏᴜᴍᴇ . ꜱᴏꜰᴛ / ᴄᴀɴᴅʏꜱʜᴀʀɪɴɢ ᴏɴ ʙᴏᴛʜ , ᴅʙʟꜱ ɪᴡᴄ / ᴅɴɪᴜɪᴅ}}$</h3>
 
 <h3 align="center">$\color{#ED4B15}{\text{ᴄᴜᴅ ꜰʀʟʏ ɪꜰ ɪ ᴋɴᴏᴡ ʏᴏᴜ ᴏʀ ᴀɴʏᴏɴᴇ ɪꜰ ᴄ x ʜ ɪꜱ ɪɴ ᴍʏ ɴᴀᴍᴇ . ɪꜰ ɴᴇɪᴛʜᴇʀ ᴛʜᴇɴ ᴡ2ᴀꜱᴋ}}$</h3>
