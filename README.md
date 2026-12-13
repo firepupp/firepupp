@@ -1,4 +1,4 @@
-Quick heads up ! I ' ll be offline / on iwc ( for your own good ) at around 8-9:30 pm ( my time , I have it on gh ) for around 10 days ( because vitamins ) ok ty !
+Quick heads up ! I ' ll be offline / on iwc ( for your own good ) at around 8-9:30 pm ( my time , I have it on gh ) for around 10 days since I feel lightheaded at that time ( because vitamins ) ok ty !
 
 <p align="center"> <img align="center" <img src="https://visitor-badge.laobi.icu/badge?page_id=lax1e.visitor-badge&left_text=%E2%A4%B7%20%E3%82%9BFires%20I%20put%20out%20!!&left_color=%23ED4B15&right_color=%23EDD015&logo=vite" alt="visitor badge"/> </p>
 
