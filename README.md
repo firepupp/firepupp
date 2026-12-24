@@ -1,8 +1,4 @@
-I ' m on a break rn focusing on maintaining my focus on school when it starts so i ' m ready for it , that means lessening my screen time . Contact me on ata ONLY since its the only thing i can see from my phone ( I use a different acc to make socials from the one on my phone ) . I will answer in ata signs though sorrey guys , anyway take care and remember there are people who care about you !! ^U^
-
-If i will be online on pt feel free to cuddle / hide ( but dont cover ) although interacting will be unreccomended because I won ' t have the time to </3
-
-( No i won ' t even be online on dc , i dont ahve it on pphone )
+LELELEL ON SCHOOL BREAK NOW THO
 
 <p align="center"> <img align="center" <img src="https://visitor-badge.laobi.icu/badge?page_id=lax1e.visitor-badge&left_text=%E2%A4%B7%20%E3%82%9BFires%20I%20put%20out%20!!&left_color=%23ED4B15&right_color=%23EDD015&logo=vite" alt="visitor badge"/> </p>
 
