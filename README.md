@@ -42,6 +42,10 @@ If i will be online on pt feel free to cuddle / hide ( but dont cover ) although
 <h4 align="center">$\color{#EDB715}{\text{ᴘᴀᴡ ᴘᴀᴛʀᴏʟ ʏᴜᴍᴇꜱʜɪᴘᴘᴇʀꜱ / " ᴄʀᴜꜱʜ " ᴏɴ ᴀ ᴘᴜᴘ , ᴀ ᴘᴜᴘᴘʏ ᴍɪɴᴅ ʏᴏᴜ .}}$</h4> 
 <h4 align="center">$\color{#EDB715}{\text{ᴛʜɪʀꜱᴛ ᴛʀᴀᴘ / " ᴛʀᴏʟʟ " ᴏʀ ɴᴏᴛ ᴘᴀʀᴀᴘʜɪʟɪᴀ ꜰʟᴀɢ ᴘᴏɴɪᴇꜱ}}$</h4> 
 <h4 align="center">$\color{#EDB715}{\text{ɢɪᴠɪɴɢ ꜱᴇxᴜᴀʟɪᴛʏ ʜᴇᴀᴅᴄᴀɴᴏɴꜱ ᴛᴏ ᴘᴜᴘꜱ [ ᴇx . ɢᴀʏ / ᴛʀᴀɴꜱ ᴍᴀʀꜱʜᴀʟʟ ʜᴄꜱ ]}}$</h4> 
+<h4 align="center">$\color{#EDB715}{\text{ɪꜰ ʏᴏᴜ ' ʀᴇ ɢᴏɴɴᴀ ʟᴀʀᴘ ᴘᴘ ᴀɴᴅ ꜱᴛᴀʀᴛ ꜱʜɪᴘᴘɪɴɢ ᴘᴜᴘᴘɪᴇꜱ ʙᴄ " ᴇᴠᴇʀʏʙᴏᴅʏ ᴅᴏᴇꜱ " ɪ ɢᴜᴇꜱꜱ . }}$</h4> 
+<h4 align="center">$\color{#EDB715}{\text{ ʙᴛᴡ ɪꜰ ʏᴏᴜ ᴊꜱ ᴅᴇʟᴇᴛᴇ ɪᴛ ᴛʜᴇ ᴅᴀᴍᴀɢᴇ ɪꜱ ꜱᴛɪʟʟ ᴅᴏɴᴇ . ʜᴏᴡ ᴄᴏᴍᴇ ᴛʜɪꜱ ʜᴀᴘᴘᴇɴᴇᴅ ꜱᴏ ᴍᴀɴʏ ᴛɪᴍᴇꜱ ᴛᴏ ᴍᴇ}}$</h4> 
+
+
 
   
 </details>
